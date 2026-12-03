@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T02:40:48.794Z",
-  "totalModels": 845,
+  "updatedAt": "2026-12-03T01:05:41.615Z",
+  "totalModels": 848,
   "byCategory": {
-    "text": 805,
+    "text": 808,
     "image": 18,
     "video": 10,
     "tts": 11,
@@ -12,13 +12,13 @@
     "OpenAI": 97,
     "DeepSeek": 39,
     "Anthropic": 40,
-    "Other": 266,
+    "Other": 268,
     "Google": 93,
     "阿里巴巴": 88,
     "xAI": 27,
     "百度": 15,
     "MiniMax": 33,
-    "智谱AI": 52,
+    "智谱AI": 53,
     "ByteDance": 2,
     "Meta": 23,
     "阶跃星辰": 7,
@@ -29,8 +29,8 @@
     "Groq": 1,
     "Ollama": 2
   },
-  "zeroCostModels": 443,
-  "metaCoverage": 402,
+  "zeroCostModels": 445,
+  "metaCoverage": 403,
   "latestVerifiedAt": "2026-05-02",
   "latestEnsures": {
     "added": 0,
@@ -38,8 +38,8 @@
     "verifiedAt": "2026-05-02"
   },
   "lastUpdate": {
-    "added": 2,
-    "updated": 715,
-    "previousTotal": 843
+    "added": 3,
+    "updated": 694,
+    "previousTotal": 845
   }
 }
