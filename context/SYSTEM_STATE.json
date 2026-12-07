@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:13:30.848Z",
+  "updatedAt": "2026-12-07T09:53:37.364Z",
   "totalModels": 852,
   "byCategory": {
     "text": 812,
@@ -39,7 +39,7 @@
   },
   "lastUpdate": {
     "added": 0,
-    "updated": 700,
+    "updated": 682,
     "previousTotal": 852
   }
 }
