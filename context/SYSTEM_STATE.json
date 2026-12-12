@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-11T21:28:55.154Z",
-  "totalModels": 855,
+  "updatedAt": "2026-12-12T11:30:58.697Z",
+  "totalModels": 856,
   "byCategory": {
-    "text": 815,
+    "text": 816,
     "image": 18,
     "video": 10,
     "tts": 11,
     "ocr": 1
   },
   "byProvider": {
-    "OpenAI": 97,
+    "OpenAI": 98,
     "DeepSeek": 39,
     "Anthropic": 40,
     "Other": 271,
@@ -29,7 +29,7 @@
     "Groq": 1,
     "Ollama": 2
   },
-  "zeroCostModels": 452,
+  "zeroCostModels": 453,
   "metaCoverage": 403,
   "latestVerifiedAt": "2026-05-02",
   "latestEnsures": {
@@ -38,7 +38,7 @@
     "verifiedAt": "2026-05-02"
   },
   "lastUpdate": {
-    "added": 0,
+    "added": 1,
     "updated": 669,
     "previousTotal": 855
   }
