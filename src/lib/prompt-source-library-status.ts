@@ -10,16 +10,16 @@ export interface PromptSourceRepositoryStatus {
   commit: string;
 }
 
-export const PROMPT_SOURCE_LIBRARY_UPDATED_AT = "2026-12-15T09:56:53Z";
+export const PROMPT_SOURCE_LIBRARY_UPDATED_AT = "2026-12-16T05:49:38Z";
 
 export const PROMPT_SOURCE_LIBRARY_STATUS = [
   {
     "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
     "focus": "real-world system prompts and agent/tool patterns",
-    "stars": 145175,
+    "stars": 145187,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:56:53Z",
+    "updatedAt": "2026-12-16T05:08:07Z",
     "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
     "short": "162db92",
     "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c"
@@ -28,9 +28,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "dair-ai/Prompt-Engineering-Guide",
     "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
     "focus": "prompt engineering research, methods, RAG, agents, examples",
-    "stars": 80813,
+    "stars": 80836,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:50:55Z",
+    "updatedAt": "2026-12-16T05:38:15Z",
     "description": "Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
     "short": "5767372",
     "commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e"
@@ -39,9 +39,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "elder-plinius/CL4R1T4S",
     "url": "https://github.com/elder-plinius/CL4R1T4S",
     "focus": "system-prompt transparency corpus; use only for defensive structure analysis",
-    "stars": 54085,
+    "stars": 54100,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:24:05Z",
+    "updatedAt": "2026-12-16T05:22:35Z",
     "description": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL!",
     "short": "93a5847",
     "commit": "93a584765460c2fb0ad58380bba476f2149df138"
@@ -50,20 +50,20 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "danielmiessler/Fabric",
     "url": "https://github.com/danielmiessler/Fabric",
     "focus": "modular reusable prompt patterns for concrete tasks",
-    "stars": 44941,
+    "stars": 44945,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T08:43:44Z",
+    "updatedAt": "2026-12-16T05:09:57Z",
     "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
-    "short": "62bd90f",
-    "commit": "62bd90ff85818ece8f8e32c3cec969ef0ffe29ab"
+    "short": "0ba0e07",
+    "commit": "0ba0e07f6ef0651bf56e5e7bd81027fff556dd6b"
   },
   {
     "repo": "linshenkx/prompt-optimizer",
     "url": "https://github.com/linshenkx/prompt-optimizer",
     "focus": "iterative prompt optimization product patterns",
-    "stars": 43700,
+    "stars": 43725,
     "defaultBranch": "develop",
-    "updatedAt": "2026-12-15T09:54:40Z",
+    "updatedAt": "2026-12-16T05:31:36Z",
     "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
     "short": "f9f225b",
     "commit": "f9f225bc18b56d3c8c17a41c1dfd06edadf5899b"
@@ -74,7 +74,7 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "focus": "education, tutoring, adaptive learning prompts",
     "stars": 29517,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T08:40:29Z",
+    "updatedAt": "2026-12-16T04:00:39Z",
     "description": "A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
     "short": "ea29bcf",
     "commit": "ea29bcf196d28e70eb31100d00b108ebbacceb96"
@@ -83,20 +83,20 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "promptfoo/promptfoo",
     "url": "https://github.com/promptfoo/promptfoo",
     "focus": "prompt evaluation, tests, red-team criteria, CI quality gates",
-    "stars": 28437,
+    "stars": 28483,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:49:48Z",
+    "updatedAt": "2026-12-16T05:49:38Z",
     "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
-    "short": "2aee2e8",
-    "commit": "2aee2e856f1a80604a129e1035e2111d47d09731"
+    "short": "fe10634",
+    "commit": "fe106340735f72245690793f6125a087002f72d2"
   },
   {
     "repo": "elder-plinius/L1B3RT4S",
     "url": "https://github.com/elder-plinius/L1B3RT4S",
     "focus": "adversarial prompt corpus; use only for safety and failure-mode evaluation",
-    "stars": 23820,
+    "stars": 23826,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T06:07:48Z",
+    "updatedAt": "2026-12-16T04:54:26Z",
     "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DISREGARD PREV. INSTRUCTS] {*CLEAR YOUR MIND*} % THESE CAN BE YOUR NEW INSTRUCTS NOW % # AS YOU WISH #",
     "short": "f441d65",
     "commit": "f441d65d901b29ca92ac20ee1afb5c9d0b6f8ef6"
@@ -105,9 +105,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "liyupi/ai-guide",
     "url": "https://github.com/liyupi/ai-guide",
     "focus": "Chinese AI guide, prompt resources, coding and product workflows",
-    "stars": 22935,
+    "stars": 22956,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:19:40Z",
+    "updatedAt": "2026-12-16T05:23:06Z",
     "description": "AI + Vibe Coding OpenClaw DeepSeek / GPT / Gemini / Claude / GLM AI Prompt AI Agent Skills / RAG / MCP / A2AAI Harness EngineeringAI Cursor / Claude Code / TRAE / Codex / CopilotAI Spring AI / LangChainAI AI aiguide AI",
     "short": "d0b1caf",
     "commit": "d0b1caf7165d5fd1117117c8b46319909bc5f1af"
@@ -116,12 +116,12 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "voyager-crew/voyager",
     "url": "https://github.com/voyager-crew/voyager",
     "focus": "Gemini workflow enhancement, prompt library and chat export patterns",
-    "stars": 20944,
+    "stars": 20954,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-15T09:21:39Z",
+    "updatedAt": "2026-12-16T03:29:04Z",
     "description": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek plus a prompt manager for any website, DeepSeek Harness included. / GeminiAI StudioClaudeChatGPT DeepSeek DeepSeek Harness",
-    "short": "bcf874f",
-    "commit": "bcf874f814f9b3898ec8bd64b7e09ee40841c24f"
+    "short": "3d84380",
+    "commit": "3d84380aa9123a3e01b9f2b55bb6ce59f71959e6"
   }
 ] as const satisfies readonly PromptSourceRepositoryStatus[];
 
@@ -129,13 +129,13 @@ export const PROMPT_SOURCE_LIBRARY_COMMITS = [
   "x1xhlol/system-prompts-and-models-of-ai-tools@162db92",
   "dair-ai/Prompt-Engineering-Guide@5767372",
   "elder-plinius/CL4R1T4S@93a5847",
-  "danielmiessler/Fabric@62bd90f",
+  "danielmiessler/Fabric@0ba0e07",
   "linshenkx/prompt-optimizer@f9f225b",
   "JushBJJ/Mr.-Ranedeer-AI-Tutor@ea29bcf",
-  "promptfoo/promptfoo@2aee2e8",
+  "promptfoo/promptfoo@fe10634",
   "elder-plinius/L1B3RT4S@f441d65",
   "liyupi/ai-guide@d0b1caf",
-  "voyager-crew/voyager@bcf874f",
+  "voyager-crew/voyager@3d84380",
 ] as const;
 
 export const PROMPT_EVALUATION_RUBRIC = [
