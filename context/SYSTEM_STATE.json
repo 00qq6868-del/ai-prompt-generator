@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:42:17.493Z",
+  "updatedAt": "2026-12-16T01:35:34.448Z",
   "totalModels": 860,
   "byCategory": {
     "text": 820,
@@ -38,8 +38,8 @@
     "verifiedAt": "2026-05-02"
   },
   "lastUpdate": {
-    "added": 4,
-    "updated": 670,
-    "previousTotal": 856
+    "added": 0,
+    "updated": 674,
+    "previousTotal": 860
   }
 }
