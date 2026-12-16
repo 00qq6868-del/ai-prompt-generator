@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T01:35:34.448Z",
-  "totalModels": 860,
+  "updatedAt": "2026-12-16T12:53:48.750Z",
+  "totalModels": 861,
   "byCategory": {
-    "text": 820,
+    "text": 821,
     "image": 18,
     "video": 10,
     "tts": 11,
@@ -25,11 +25,11 @@
     "Cohere": 11,
     "Mistral AI": 6,
     "月之暗面": 8,
-    "字节豆包": 35,
+    "字节豆包": 36,
     "Groq": 1,
     "Ollama": 2
   },
-  "zeroCostModels": 455,
+  "zeroCostModels": 456,
   "metaCoverage": 405,
   "latestVerifiedAt": "2026-05-02",
   "latestEnsures": {
@@ -38,8 +38,8 @@
     "verifiedAt": "2026-05-02"
   },
   "lastUpdate": {
-    "added": 0,
-    "updated": 674,
+    "added": 1,
+    "updated": 670,
     "previousTotal": 860
   }
 }
