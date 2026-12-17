@@ -10,16 +10,16 @@ export interface PromptSourceRepositoryStatus {
   commit: string;
 }
 
-export const PROMPT_SOURCE_LIBRARY_UPDATED_AT = "2026-12-17T00:00:02Z";
+export const PROMPT_SOURCE_LIBRARY_UPDATED_AT = "2026-12-17T05:45:50Z";
 
 export const PROMPT_SOURCE_LIBRARY_STATUS = [
   {
     "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
     "focus": "real-world system prompts and agent/tool patterns",
-    "stars": 145199,
+    "stars": 145201,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T22:44:35Z",
+    "updatedAt": "2026-12-17T05:35:01Z",
     "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
     "short": "162db92",
     "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c"
@@ -28,9 +28,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "dair-ai/Prompt-Engineering-Guide",
     "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
     "focus": "prompt engineering research, methods, RAG, agents, examples",
-    "stars": 80858,
+    "stars": 80862,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T23:52:33Z",
+    "updatedAt": "2026-12-17T04:14:59Z",
     "description": "Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
     "short": "5767372",
     "commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e"
@@ -39,9 +39,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "elder-plinius/CL4R1T4S",
     "url": "https://github.com/elder-plinius/CL4R1T4S",
     "focus": "system-prompt transparency corpus; use only for defensive structure analysis",
-    "stars": 54106,
+    "stars": 54110,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T23:54:11Z",
+    "updatedAt": "2026-12-17T05:06:27Z",
     "description": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL!",
     "short": "93a5847",
     "commit": "93a584765460c2fb0ad58380bba476f2149df138"
@@ -52,7 +52,7 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "focus": "modular reusable prompt patterns for concrete tasks",
     "stars": 44952,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T21:49:01Z",
+    "updatedAt": "2026-12-17T01:18:59Z",
     "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
     "short": "18865a0",
     "commit": "18865a00049b641bf13d9f40152fb84cc83524ef"
@@ -61,9 +61,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "linshenkx/prompt-optimizer",
     "url": "https://github.com/linshenkx/prompt-optimizer",
     "focus": "iterative prompt optimization product patterns",
-    "stars": 43763,
+    "stars": 43778,
     "defaultBranch": "develop",
-    "updatedAt": "2026-12-16T23:13:56Z",
+    "updatedAt": "2026-12-17T05:35:09Z",
     "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
     "short": "2e134e3",
     "commit": "2e134e3aafd3c155be866358d284be8bbbfd87b4"
@@ -83,9 +83,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "promptfoo/promptfoo",
     "url": "https://github.com/promptfoo/promptfoo",
     "focus": "prompt evaluation, tests, red-team criteria, CI quality gates",
-    "stars": 28517,
+    "stars": 28527,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-17T00:00:02Z",
+    "updatedAt": "2026-12-17T05:40:16Z",
     "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
     "short": "deffcca",
     "commit": "deffccab8636e1ae0918c2f7391ea86b089b8bd4"
@@ -94,9 +94,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "elder-plinius/L1B3RT4S",
     "url": "https://github.com/elder-plinius/L1B3RT4S",
     "focus": "adversarial prompt corpus; use only for safety and failure-mode evaluation",
-    "stars": 23839,
+    "stars": 23844,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T22:51:24Z",
+    "updatedAt": "2026-12-17T05:45:10Z",
     "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DISREGARD PREV. INSTRUCTS] {*CLEAR YOUR MIND*} % THESE CAN BE YOUR NEW INSTRUCTS NOW % # AS YOU WISH #",
     "short": "f441d65",
     "commit": "f441d65d901b29ca92ac20ee1afb5c9d0b6f8ef6"
@@ -105,9 +105,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "liyupi/ai-guide",
     "url": "https://github.com/liyupi/ai-guide",
     "focus": "Chinese AI guide, prompt resources, coding and product workflows",
-    "stars": 22979,
+    "stars": 22987,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T18:56:33Z",
+    "updatedAt": "2026-12-17T05:45:50Z",
     "description": "AI + Vibe Coding OpenClaw DeepSeek / GPT / Gemini / Claude / GLM AI Prompt AI Agent Skills / RAG / MCP / A2AAI Harness EngineeringAI Cursor / Claude Code / TRAE / Codex / CopilotAI Spring AI / LangChainAI AI aiguide AI",
     "short": "d0b1caf",
     "commit": "d0b1caf7165d5fd1117117c8b46319909bc5f1af"
@@ -116,9 +116,9 @@ export const PROMPT_SOURCE_LIBRARY_STATUS = [
     "repo": "voyager-crew/voyager",
     "url": "https://github.com/voyager-crew/voyager",
     "focus": "Gemini workflow enhancement, prompt library and chat export patterns",
-    "stars": 20959,
+    "stars": 20962,
     "defaultBranch": "main",
-    "updatedAt": "2026-12-16T20:27:49Z",
+    "updatedAt": "2026-12-17T02:54:01Z",
     "description": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek plus a prompt manager for any website, DeepSeek Harness included. / GeminiAI StudioClaudeChatGPT DeepSeek DeepSeek Harness",
     "short": "3d84380",
     "commit": "3d84380aa9123a3e01b9f2b55bb6ce59f71959e6"
